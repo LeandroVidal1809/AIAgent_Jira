@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Repos\\AIAgent_Jira\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|JiraTicketAgent.Worker\\JiraTicketAgent.Worker.csproj|c:\\repos\\aiagent_jira\\jiraticketagent.worker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|JiraTicketAgent.Worker\\JiraTicketAgent.Worker.csproj|solutionrelative:jiraticketagent.worker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89D152C9-B14A-A5E4-C686-8FE1757EF9ED}|JiraTicketAgent.Test\\JiraTicketAgent.Tests.csproj|c:\\repos\\aiagent_jira\\jiraticketagent.test\\jiracommentskilltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89D152C9-B14A-A5E4-C686-8FE1757EF9ED}|JiraTicketAgent.Test\\JiraTicketAgent.Tests.csproj|solutionrelative:jiraticketagent.test\\jiracommentskilltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89D152C9-B14A-A5E4-C686-8FE1757EF9ED}|JiraTicketAgent.Test\\JiraTicketAgent.Tests.csproj|c:\\repos\\aiagent_jira\\jiraticketagent.test\\jirastatusskilltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89D152C9-B14A-A5E4-C686-8FE1757EF9ED}|JiraTicketAgent.Test\\JiraTicketAgent.Tests.csproj|solutionrelative:jiraticketagent.test\\jirastatusskilltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89D152C9-B14A-A5E4-C686-8FE1757EF9ED}|JiraTicketAgent.Test\\JiraTicketAgent.Tests.csproj|c:\\repos\\aiagent_jira\\jiraticketagent.test\\orchestratortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89D152C9-B14A-A5E4-C686-8FE1757EF9ED}|JiraTicketAgent.Test\\JiraTicketAgent.Tests.csproj|solutionrelative:jiraticketagent.test\\orchestratortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89D152C9-B14A-A5E4-C686-8FE1757EF9ED}|JiraTicketAgent.Test\\JiraTicketAgent.Tests.csproj|c:\\repos\\aiagent_jira\\jiraticketagent.test\\testhelpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89D152C9-B14A-A5E4-C686-8FE1757EF9ED}|JiraTicketAgent.Test\\JiraTicketAgent.Tests.csproj|solutionrelative:jiraticketagent.test\\testhelpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89D152C9-B14A-A5E4-C686-8FE1757EF9ED}|JiraTicketAgent.Test\\JiraTicketAgent.Tests.csproj|c:\\repos\\aiagent_jira\\jiraticketagent.test\\validationskilltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89D152C9-B14A-A5E4-C686-8FE1757EF9ED}|JiraTicketAgent.Test\\JiraTicketAgent.Tests.csproj|solutionrelative:jiraticketagent.test\\validationskilltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|JiraTicketAgent.Worker\\JiraTicketAgent.Worker.csproj|c:\\repos\\aiagent_jira\\jiraticketagent.worker\\agent\\illmclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|JiraTicketAgent.Worker\\JiraTicketAgent.Worker.csproj|solutionrelative:jiraticketagent.worker\\agent\\illmclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Repos\\AIAgent_Jira\\JiraTicketAgent.Worker\\appsettings.json",
+              "RelativeDocumentMoniker": "JiraTicketAgent.Worker\\appsettings.json",
+              "ToolTip": "C:\\Repos\\AIAgent_Jira\\JiraTicketAgent.Worker\\appsettings.json",
+              "RelativeToolTip": "JiraTicketAgent.Worker\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-10T01:56:09.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JiraCommentSkillTests.cs",
+              "DocumentMoniker": "C:\\Repos\\AIAgent_Jira\\JiraTicketAgent.Test\\JiraCommentSkillTests.cs",
+              "RelativeDocumentMoniker": "JiraTicketAgent.Test\\JiraCommentSkillTests.cs",
+              "ToolTip": "C:\\Repos\\AIAgent_Jira\\JiraTicketAgent.Test\\JiraCommentSkillTests.cs",
+              "RelativeToolTip": "JiraTicketAgent.Test\\JiraCommentSkillTests.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:55:56.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JiraStatusSkillTests.cs",
+              "DocumentMoniker": "C:\\Repos\\AIAgent_Jira\\JiraTicketAgent.Test\\JiraStatusSkillTests.cs",
+              "RelativeDocumentMoniker": "JiraTicketAgent.Test\\JiraStatusSkillTests.cs",
+              "ToolTip": "C:\\Repos\\AIAgent_Jira\\JiraTicketAgent.Test\\JiraStatusSkillTests.cs",
+              "RelativeToolTip": "JiraTicketAgent.Test\\JiraStatusSkillTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:55:24.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrchestratorTests.cs",
+              "DocumentMoniker": "C:\\Repos\\AIAgent_Jira\\JiraTicketAgent.Test\\OrchestratorTests.cs",
+              "RelativeDocumentMoniker": "JiraTicketAgent.Test\\OrchestratorTests.cs",
+              "ToolTip": "C:\\Repos\\AIAgent_Jira\\JiraTicketAgent.Test\\OrchestratorTests.cs",
+              "RelativeToolTip": "JiraTicketAgent.Test\\OrchestratorTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:54:47.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TestHelpers.cs",
+              "DocumentMoniker": "C:\\Repos\\AIAgent_Jira\\JiraTicketAgent.Test\\TestHelpers.cs",
+              "RelativeDocumentMoniker": "JiraTicketAgent.Test\\TestHelpers.cs",
+              "ToolTip": "C:\\Repos\\AIAgent_Jira\\JiraTicketAgent.Test\\TestHelpers.cs",
+              "RelativeToolTip": "JiraTicketAgent.Test\\TestHelpers.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:54:37.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ValidationSkillTests.cs",
+              "DocumentMoniker": "C:\\Repos\\AIAgent_Jira\\JiraTicketAgent.Test\\ValidationSkillTests.cs",
+              "RelativeDocumentMoniker": "JiraTicketAgent.Test\\ValidationSkillTests.cs",
+              "ToolTip": "C:\\Repos\\AIAgent_Jira\\JiraTicketAgent.Test\\ValidationSkillTests.cs",
+              "RelativeToolTip": "JiraTicketAgent.Test\\ValidationSkillTests.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:54:34.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ILLMClient.cs",
+              "DocumentMoniker": "C:\\Repos\\AIAgent_Jira\\JiraTicketAgent.Worker\\Agent\\ILLMClient.cs",
+              "RelativeDocumentMoniker": "JiraTicketAgent.Worker\\Agent\\ILLMClient.cs",
+              "ToolTip": "C:\\Repos\\AIAgent_Jira\\JiraTicketAgent.Worker\\Agent\\ILLMClient.cs",
+              "RelativeToolTip": "JiraTicketAgent.Worker\\Agent\\ILLMClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:54:29.194Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+# ══════════════════════════════════════════════════════════
+#  JiraTicketAgent — .gitignore
+#  IMPORTANT: credentials must NEVER be committed to the repo.
+#  See the "Secrets Setup" section at the bottom for local dev.
+# ══════════════════════════════════════════════════════════
+
+# ── .NET Build outputs ────────────────────────────────────
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ── .NET Runtime ──────────────────────────────────────────
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ── NuGet ─────────────────────────────────────────────────
+*.nupkg
+*.snupkg
+**/[Pp]ackages/
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+nuget.config
+
+# ── Visual Studio ─────────────────────────────────────────
+.vs/
+*.rsuser
+*.vsp
+*.vspx
+*.sap
+*_i.c
+*_p.c
+*_h.h
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.pch
+*.pdb
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*_wpftmp.csproj
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+
+# ── Rider / JetBrains ─────────────────────────────────────
+.idea/
+*.sln.iml
+
+# ── VS Code ───────────────────────────────────────────────
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json.example
+
+# ── Test results ──────────────────────────────────────────
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml
+coverage*.json
+coverage*.opencover.xml
+coverage*.cobertura.xml
+*.coveragexml
+*.coverage
+
+# ── Publish / Deploy ──────────────────────────────────────
+*.[Pp]ublish.xml
+*.azurePubxml
+*.pubxml
+*.publishproj
+PublishScripts/
+
+# ══════════════════════════════════════════════════════════
+#  🔐 SECRETS — NEVER COMMIT CREDENTIALS
+# ══════════════════════════════════════════════════════════
+
+# Environment-specific appsettings with real credentials.
+# The repo should only contain appsettings.json with empty
+# placeholders (e.g. "ApiToken": "YOUR_API_TOKEN_HERE").
+appsettings.Production.json
+appsettings.Staging.json
+appsettings.Development.json
+appsettings.Local.json
+
+# Explicit local secret files
+secrets.json
+local.settings.json
+*.secrets.json
+
+# .NET User Secrets are stored outside the project folder:
+#   Windows  : %APPDATA%\Microsoft\UserSecrets\<id>\secrets.json
+#   Linux/Mac: ~/.microsoft/usersecrets/<id>/secrets.json
+# They are never inside the repo — this entry is just a safeguard.
+secrets/
+
+# Azure / cloud credential files
+*.publishsettings
+*.credentials
+.azure/
+azure.json
+ServiceAccountCredentials.json
+
+# ── Environment variable files ────────────────────────────
+.env
+.env.local
+.env.development
+.env.staging
+.env.production
+*.env
+
+# ── Certificates and private keys ─────────────────────────
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.crt
+
+# ══════════════════════════════════════════════════════════
+#  OS
+# ══════════════════════════════════════════════════════════
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ══════════════════════════════════════════════════════════
+#  🚀 SECRETS SETUP FOR LOCAL DEVELOPMENT
+#  Read this before running the project for the first time.
+# ══════════════════════════════════════════════════════════
+#
+#  The appsettings.json checked into the repo contains only
+#  placeholder values — never real credentials.
+#
+#  To supply real values locally, use .NET User Secrets:
+#
+#    cd JiraTicketAgent.Worker
+#    dotnet user-secrets set "Jira:BaseUrl"    "https://yourcompany.atlassian.net"
+#    dotnet user-secrets set "Jira:Email"      "you@yourcompany.com"
+#    dotnet user-secrets set "Jira:ApiToken"   "your-jira-api-token"
+#    dotnet user-secrets set "Claude:ApiKey"   "sk-ant-..."
+#    dotnet user-secrets set "Copilot:ApiKey"  "your-azure-openai-key"
+#
+#  The UserSecretsId is already configured in the .csproj,
+#  so this works out of the box with no extra setup.
+#
+#  For production deployments use one of:
+#    - Azure Key Vault
+#    - Environment variables (Docker / Kubernetes)
+#    - A secrets manager (HashiCorp Vault, AWS Secrets Manager)
+#
+#  NEVER store real API keys in appsettings.json.
+#  NEVER commit a file that contains real credentials.
+# ══════════════════════════════════════════════════════════
